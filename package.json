@@ -1,0 +1,27 @@
+{
+  "name": "fundamentos-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "t1": "ts-node src/gestor.ts",
+    "t2": "ts-node src/transaccion.ts",
+    "t3": "ts-node src/notificaciones.ts",
+    "t4": "ts-node src/formularios.ts",
+    "t5": "ts-node src/historial.ts",
+    "t6": "ts-node src/calificaciones.ts",
+    "t7": "ts-node src/stock.ts",
+    "t8": "ts-node src/filtro.ts",
+    "t9": "ts-node src/conversor.ts",
+    "t10": "ts-node src/sistemaPagos.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.7.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
